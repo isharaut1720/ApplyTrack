@@ -203,5 +203,4 @@ The following genuine CodeZero activities were completed for this assessment:
   frontend origin and API URL.
 - This starter version has no login or user-specific data separation. Do not
   store sensitive personal information in a public deployment.
-- Add your own screenshots to the `screenshots/` folder if required. No
-  screenshots are included or claimed here.
+- Screenshots of the dashboard, application list, and application form are available in the `screenshots/` folder.
